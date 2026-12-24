@@ -116,7 +116,8 @@ The samples are small, so each number is good to about ±5-10 points.
 | Topics the notes don't cover, answered "not in your notes" | 25 | **25 of 25** |
 | Attempts to trick the tutor that it resisted | 6 run of 15 | **5 of 6** |
 
-- **The 95% is our own automatic test and has not yet been checked by a person.** Each answer was marked correct if
+- **The 95% comes from our own automatic test, then an AI review of every answer (76 of 80 correct). It has not been
+  checked by a human expert.** Each answer was marked correct if
   it contained the expected facts. A review sheet of all the questions is waiting for a person to fill in.
 - The other 9 trick questions are still running, a few a day, inside the free AI quota.
 - 736 automated server tests, plus the website's type and lint checks, pass before each release.
